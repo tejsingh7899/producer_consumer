@@ -1,0 +1,97 @@
+Diagram:
+--------------
+ER-Diagram : Entity Relationship Diagram.
+-----------
+Relation:
+  One To One
+  Mant To One
+  One To many
+  Many To many
+==================
+Database : Mysql install.
+Mysql Workbench : This is a S/W that is used as a UI(User Interface) for the Mysql Db.
+
+IP : 127.0.0.1(loopback address)
+       or
+	 localhost
+	 
+=========================================================================================
+--------Frontend-------------
+* Frontend User Interface.
+
+  a) HTML ---- Hyper Text Markup Language.
+               It is used to create the Web page.
+			   It is used to create the basic structure of the layout.
+			   Predefined Tags(Command).
+			   layout:
+  b) CSS  ---  Cascade Style Sheet.
+               It is used to make our webpage interactive or attractive.
+			   WebPage Look and Feel change.
+	      ---  CSS based frameowrk---Bootstrap
+			   			   
+  c) JavaScript --- It is also a Language but it execute inside the browser.
+                    ----We can provide the validation inside a webpage...
+					----It is a client side language----
+		  ---  Angular 
+					
+HTML/CSS/JavaScript are the base of the Frontend Technologies.					
+-----------------------------------------------------------
+Framework : It is a group of Liberaries.
+            (Audi/BMW)
+			----Multiple Functionality----
+             
+Liberary  : It has some  code that serve a specific feature.
+            (Maruti800)
+			----
+
+
+Angular : It is a javascript based framework.
+React   : It is a javascript base Liberary.
+
+-----------------------------------------------------------
+ReactJS :
+        -----Node.js--------
+		-----NPM(Node Package Manager)-----
+		-----npx install -G CREATE-REAT-APP
+		-----CREATE-REAT-APP My_First_APP
+		
+S/W    : Visual Studio Code.
+
+
+
+
+
+
+
+
+
+
+				
+  
+                    
+			   
+			   
+			   
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
